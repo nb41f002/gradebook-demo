@@ -1,0 +1,1 @@
+run(async()=>{await start();const v=new URLSearchParams(location.search).get('view');if(['reports','classReview','history'].includes(v)){page=v;render();}installGuestControls();});

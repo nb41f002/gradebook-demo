@@ -1,0 +1,49 @@
+/* v0.8: readable interface preferences; printed certificates retain their approved paper palette. */
+.preferences-bar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 18px;min-height:64px;padding:10px 24px;background:#fff;border-bottom:1px solid var(--line);color:var(--ink)}
+.preferences-bar time{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}.preference-controls{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.preference-controls label{display:flex;align-items:center;gap:8px;font-size:14px}.preference-controls select{min-height:42px;padding:7px 10px;font-size:15px}.demo{position:static}.sidebar{top:var(--top-bars-height,112px)}
+.back-to-top{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:25;display:flex;align-items:center;gap:8px;background:var(--teal);border:1px solid var(--teal);color:white;box-shadow:0 4px 18px #132b4226;min-height:48px;padding:10px 16px;font-size:14px}.back-to-top[hidden]{display:none}.back-to-top:hover{background:#0d665b;color:white}.back-to-top>span:first-child{font-size:22px;line-height:1}body{scroll-padding-top:90px}#content{padding-bottom:90px}
+html[data-theme=dark]{color-scheme:dark;--navy:#c5dcff;--ink:#e6edf7;--muted:#b6c4d6;--teal:#74dac3;--line:#3a495e;--bg:#111a28}
+html[data-theme=dark] body{--muted:#b6c4d6;background:#111a28;color:#e6edf7}
+html[data-theme=dark] .preferences-bar,html[data-theme=dark] .sidebar{background:#172233;color:#e6edf7}
+html[data-theme=dark] .demo{background:#202e43;color:#d3e0f2;border-color:#3a495e}
+html[data-theme=dark] button,html[data-theme=dark] input,html[data-theme=dark] select,html[data-theme=dark] textarea{background:#1e2c40;color:#e6edf7;border-color:#536179}
+html[data-theme=dark] button:hover{background:#2b3f58}html[data-theme=dark] button.primary,html[data-theme=dark] .back-to-top{background:#167d70;color:#fff;border-color:#258f81}
+html[data-theme=dark] button:disabled{opacity:.58}html[data-theme=dark] .brand,html[data-theme=dark] .brand strong{color:#eef5ff}html[data-theme=dark] .brand img{background:white;border-radius:5px}
+html[data-theme=dark] nav button.active,html[data-theme=dark] .grades-menu button.active{background:#284761;color:#e8f4ff}html[data-theme=dark] nav button:hover{background:#25374f}
+html[data-theme=dark] .toolbar,html[data-theme=dark] .table-wrap,html[data-theme=dark] .grade-card,html[data-theme=dark] .report-options,html[data-theme=dark] .curriculum,html[data-theme=dark] .grades-menu,html[data-theme=dark] .maintenance-grid section,html[data-theme=dark] .event-card,html[data-theme=dark] .login-panel,html[data-theme=dark] dialog,html[data-theme=dark] .signature-card,html[data-theme=dark] .settings-panel{background:#192638;color:#e6edf7;border-color:#3a495e}
+html[data-theme=dark] dialog::backdrop{background:#050b15b3}html[data-theme=dark] dialog{color:#e6edf7}
+html[data-theme=dark] .table-wrap th,html[data-theme=dark] dialog th,html[data-theme=dark] .import-preview th{background:#223248;color:#cfdbeb;border-color:#3a495e}
+html[data-theme=dark] .table-wrap td,html[data-theme=dark] dialog td,html[data-theme=dark] .student-label{border-color:#3a495e}html[data-theme=dark] .table-wrap tbody tr:hover,html[data-theme=dark] dialog tbody tr:hover{background:#23334a}
+html[data-theme=dark] .student-label,html[data-theme=dark] .score-fields,html[data-theme=dark] .sel-fields,html[data-theme=dark] .retake-panel,html[data-theme=dark] .sel-summary,html[data-theme=dark] .year-summary{background:#1b2b40;color:#e6edf7;border-color:#3a495e}
+html[data-theme=dark] .v6-total{color:#88e2cf}html[data-theme=dark] .v6-total small,html[data-theme=dark] .student-label small,html[data-theme=dark] .sel-summary small{color:#bdcada}
+html[data-theme=dark] .grades-tabs button[aria-selected=true]{background:#1e554e;color:#caffef;border-color:#52ae9e}
+html[data-theme=dark] .notice,html[data-theme=dark] .status,html[data-theme=dark] .tag,html[data-theme=dark] .avatar{background:#25423c;color:#c2f3df;border-color:#4a9c8b}html[data-theme=dark] .status.pending,html[data-theme=dark] .callout,html[data-theme=dark] .legacy-note{background:#413921;color:#f8d991}html[data-theme=dark] .status.off{background:#374051;color:#d7dfeb}
+html[data-theme=dark] .section-label{color:#aabbd0}html[data-theme=dark] #auth-error,html[data-theme=dark] .import-error{color:#ffb0b0}html[data-theme=dark] .link{color:#8ce4d3}html[data-theme=dark] .book-page-label,html[data-theme=dark] .book-status{color:#ccd9ea}
+html[data-theme=dark] #toast{background:#e6edf7;color:#142135;border:1px solid #fff}html[data-theme=dark] input::placeholder,html[data-theme=dark] textarea::placeholder{color:#a9b8cb}
+/* Keep report content and signature artwork independent of the application theme. */
+.book-sheet{color-scheme:light;--navy:#17376d;--ink:#20314b;--muted:#788397;--teal:#12786c;--line:#e5eaf0;--bg:#fff;background-color:#fff}
+@media(max-width:760px){.preferences-bar{padding:9px 12px;gap:7px;justify-content:center}.preferences-bar time{width:100%;text-align:center;font-size:12px}.preference-controls{gap:12px;justify-content:center;width:100%}.preference-controls label{font-size:12px;gap:5px}.preference-controls select{font-size:14px;max-width:115px}.sidebar{top:auto}.back-to-top{right:12px;bottom:max(12px,env(safe-area-inset-bottom));padding:8px 12px;font-size:12px}.heading .actions{flex-wrap:wrap}html[lang=en] .sidebar nav button{white-space:normal;max-width:100%}.preferences-bar+.demo{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.preferences-bar,.back-to-top{display:none!important}html[data-theme=dark],html[data-theme=dark] body{color-scheme:light;background:white;color:#20314b}.book-sheet{--navy:#17376d;--ink:#20314b;--muted:#788397;--teal:#12786c;--line:#e5eaf0;--bg:#fff}}
+html[data-theme=dark] .autosave-status{background:#22453d;color:#c2f3df}html[data-theme=dark] .autosave-status[data-error=true]{background:#49381e;color:#ffe0a3}html[data-theme=dark] .signature-empty{background:#223248;color:#c0cddd}html[data-theme=dark] .signature-confirm,html[data-theme=dark] .signature-card img{color-scheme:light;background:#fff}
+/* Readable field labels override the v6 card palette without affecting report sheets. */
+html[data-theme=dark] .grade-card label,
+html[data-theme=dark] .score-fields label,
+html[data-theme=dark] .sel-fields label,
+html[data-theme=dark] .retake-panel label,
+html[data-theme=dark] .retake-panel summary,
+html[data-theme=dark] .sel-summary{color:#e0eaf5}
+html[data-theme=dark] .seat,
+html[data-theme=dark] .retake-panel small,
+html[data-theme=dark] .subjects small,
+html[data-theme=dark] .footnote,
+html[data-theme=dark] .toolbar .control,
+html[data-theme=dark] .report-options label{color:#becedf}
+html[data-theme=dark] .sel-summary strong{color:#a4e8f4}
+html[data-theme=dark] .grade-card input,
+html[data-theme=dark] .grade-card select,
+html[data-theme=dark] .grade-card textarea{color:#f0f5fb;background:#1e2c40;border-color:#71809a}
+html[data-theme=dark] .grade-card input:disabled,
+html[data-theme=dark] .grade-card select:disabled,
+html[data-theme=dark] .grade-card textarea:disabled{color:#bbc9dc;opacity:1;background:#253247}
+html[data-theme=dark] .checkline input[type=checkbox]{accent-color:#74dac3}

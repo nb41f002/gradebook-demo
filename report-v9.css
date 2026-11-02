@@ -1,0 +1,118 @@
+
+/* V9 bilingual assessment guide and complete numeric SEL rubric. */
+.report-v9 .book-identity{margin-left:auto;align-self:center;text-align:right;width:260px;max-width:260px;padding:0!important}
+.report-v9 .book-header{justify-content:space-between}
+.report-v9 .v9-rubric-lead{display:flex;gap:22px;align-items:center;margin-bottom:16px}
+.report-v9 .v9-rubric-lead>strong{font:600 54px/1 'Cormorant Garamond';color:var(--book-color)}
+.report-v9 .v9-rubric-lead>strong small{font:400 22px 'Noto Sans TC'}
+.report-v9 .v9-rubric-lead b{font-size:17px;color:var(--book-color)}
+.report-v9 .v9-rubric-lead p{font:400 13px/1.65 'Noto Sans TC';margin:4px 0 0}
+.report-v9 .v9-rubric{table-layout:fixed;width:100%;border-collapse:collapse;font:400 13px/1.45 'Noto Sans TC';color:#35434b}
+.report-v9 .v9-rubric thead th{background:#edf5f8;border-top:1.5px solid var(--book-color);border-bottom:1px solid #abc5d1;padding:8px;text-align:left;color:var(--book-color)}
+.report-v9 .v9-rubric thead th:first-child{width:21%}
+.report-v9 .v9-rubric thead strong{font:600 27px/1 'Cormorant Garamond';float:left;margin-right:10px}
+.report-v9 .v9-rubric thead span,.report-v9 .v9-rubric thead small{display:block;font-size:12px;line-height:1.45;font-weight:400}
+.report-v9 .v9-rubric tbody th,.report-v9 .v9-rubric tbody td{padding:10px 9px;border-bottom:1px solid #cddce4;border-right:1px solid #e4edf1;text-align:left;vertical-align:middle}
+.report-v9 .v9-rubric tbody td:last-child{border-right:0}
+.report-v9 .v9-rubric tbody th{font-weight:400}
+.report-v9 .v9-rubric tbody b{font-size:15px;font-weight:500;color:var(--book-color)}
+.report-v9 .v9-rubric tbody em{font-style:normal;color:var(--book-color);margin-right:8px}
+.report-v9 .v9-rubric tbody span{display:block;font-size:12px;line-height:1.3;margin:3px 0}
+.report-v9 .v9-rubric tbody small{display:block;font-size:11px;line-height:1.4;color:#60717b}
+.report-v9 .v9-rubric-foot{font:400 12px/1.55 'Noto Sans TC';margin-top:12px}
+.report-v9 .v8-grade-table .v8-subject-cell{width:122px}
+.report-v9 .v8-grade-table .v8-exam-cell{width:72px}
+.report-v9 .v8-grade-table .v8-formative-cell{width:83px}
+.report-v9 .v8-grade-table .v8-sel-cell{width:auto;font-size:11px;word-break:normal;overflow-wrap:normal;line-height:1.45}
+.report-v9 .v8-grade-table .v9-daily-group{width:350px;background:#edf5f8;font-size:15px}
+.report-v9 .v9-daily-group strong{font-weight:600;margin-left:8px}
+.report-v9 .v8-grade-table .v8-total-cell{width:75px}
+.report-v9 .v8-grade-table .v8-comment-cell{width:auto}
+.report-v9 .v8-grade-table thead th{font-size:12px;padding:7px 4px;overflow-wrap:normal}
+.report-v9 .v8-grade-table tbody th,.report-v9 .v8-grade-table tbody td{padding-top:10px;padding-bottom:10px}
+.report-v9 .v8-grade-table .v8-comment-cell p{font-size:13px}
+.report-v9 .v8-retake small{font-size:9px}
+.report-v9.book-sel .book-header{height:96px}
+.report-v9.book-sel .book-flow{height:calc(100% - 112px);padding-top:14px}
+.report-v9 .v9-rubric tbody th,.report-v9 .v9-rubric tbody td{padding:6px 9px}
+.report-v9 .v9-rubric-lead{margin-bottom:10px}
+.report-v9 .v9-rubric-lead>strong{font-size:46px}
+.report-v9 .v9-rubric-foot{margin-top:8px;font-size:11px}
+@media print{body>main.pages{display:block!important}.sheet-wrap{break-after:page}.sheet-wrap:last-child{break-after:auto}}
+.report-v9.image-interior.horizontal .book-identity{margin-right:0}
+.report-v9 .v9-rubric{white-space:normal}
+.report-v9 .v9-rubric tbody td{font:inherit;white-space:normal;overflow-wrap:break-word}
+.report-v9 .v8-grade-table tbody th,.report-v9 .v8-grade-table tbody td{padding-top:4px;padding-bottom:4px}
+.report-v9 .v8-retake small{white-space:nowrap;font-size:9px}
+.report-v9 .v8-grade-table .v8-exam-cell{width:84px}
+.report-v9 .v9-rubric-lead p{font-size:12px;line-height:1.45}
+.report-v9 .v9-rubric-lead{gap:18px;margin-bottom:8px}
+.report-v9 .v9-rubric tbody td{padding:5px 8px;line-height:1.4}
+.report-v9 .v9-rubric tbody th{padding:5px 8px}
+.report-v9 .v9-rubric-foot{line-height:1.4}
+.report-v9 .v8-scheme small{display:none}
+.report-v9 .v8-grade-table tbody th,.report-v9 .v8-grade-table tbody td{padding-top:3px;padding-bottom:3px}
+
+.report-v9 .book-identity{margin-right:0!important}
+.report-v9 .v9-guide-columns{display:grid;grid-template-columns:1fr 1fr;gap:32px;font:400 14px/1.6 'Noto Sans TC',sans-serif}
+.report-v9 .v9-guide-columns>section{min-width:0}
+.report-v9 .v9-guide-columns>section+section{border-left:1px solid #d5e0e6;padding-left:27px}
+.report-v9 .v9-language-label{color:var(--book-color);letter-spacing:1.4px;font-size:11px;margin-bottom:12px}
+.report-v9 .v9-guide-columns h3{font-size:18px;margin:17px 0 9px;line-height:1.3}
+.report-v9 .v9-guide-columns h3:first-of-type{margin-top:0}
+.report-v9 .v9-guide-columns p{font:inherit;margin:8px 0}
+.report-v9 .v9-guide-columns ul{margin:8px 0 0;padding-left:18px}
+.report-v9 .v9-guide-columns li{margin:6px 0}
+.report-v9 .v9-weight-line{font-size:13px;line-height:1.6;color:var(--book-color)}
+.report-v9 .v9-weight-line b{font-size:19px;font-weight:600}
+.report-v9 .v9-weight-line i{font-style:normal;padding:0 3px}
+.report-v9 .v9-policy-note{display:grid;grid-template-columns:1fr 1fr;gap:4px 32px;border-top:1px solid #d5e0e6;padding-top:10px;margin-top:14px;font:400 12px/1.5 'Noto Sans TC',sans-serif;color:#53626b}
+.report-v9.book-guide.horizontal .book-header{height:96px}
+.report-v9.book-guide.horizontal .book-flow{height:calc(100% - 112px);padding-top:16px}
+.report-v9 .v9-rubric-lead .v9-bilingual{display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1}
+.report-v9 .v9-rubric-lead{gap:18px;margin-bottom:12px}
+.report-v9 .v9-rubric-lead p{font-size:13px;line-height:1.5;margin:0}
+.report-v9 .v9-rubric thead th:first-child{width:16%}
+.report-v9 .v9-rubric thead th{padding:8px 6px}
+.report-v9 .v9-rubric thead strong{font-size:29px}
+.report-v9 .v9-rubric thead span{font-size:12px}
+.report-v9 .v9-rubric thead small{font-size:11px}
+.report-v9 .v9-rubric tbody th{padding:10px 7px}
+.report-v9 .v9-rubric tbody td{padding:10px 6px}
+.report-v9 .v9-rubric tbody th span{font-size:12px;line-height:1.45}
+.report-v9 .v9-rubric-pair{display:grid;grid-template-columns:0.9fr 1.1fr;gap:7px}
+.report-v9 .v9-rubric tbody .v9-rubric-pair>span{display:block;font-size:12px;line-height:1.5;margin:0;overflow-wrap:normal}
+.report-v9 .v9-rubric tbody .v9-rubric-pair>span+span{border-left:1px solid #e1e8ec;padding-left:7px;font-size:11.5px;line-height:1.4}
+.report-v9 .v9-exam-used{display:block;font:400 10px/1.35 'Noto Sans TC';margin-top:4px;color:var(--book-color)}
+.report-v9.vertical .v9-guide-columns{gap:18px;font-size:13px;line-height:1.65}
+.report-v9.vertical .v9-guide-columns>section+section{padding-left:16px}
+.report-v9.vertical .v9-weight-line{font-size:12px}
+.report-v9.vertical .v9-weight-line b{font-size:18px}
+.report-v9.vertical .v9-rubric-pair{display:block}
+.report-v9.vertical .v9-rubric tbody .v9-rubric-pair>span+span{border-left:0;padding-left:0;margin-top:5px}
+.report-v9.vertical .v9-rubric tbody td{padding:8px 5px}
+.report-v9.vertical .v9-rubric thead strong{float:none;display:block;margin-bottom:4px}
+.report-v9.vertical .v9-rubric thead th:first-child{width:19%}
+.report-v9.vertical .v9-rubric-lead .v9-bilingual{gap:14px}
+.report-v9.vertical .v9-rubric-lead p{font-size:12px}
+.report-v9.vertical .v8-grade-table .v9-daily-group{width:240px}
+.report-v9.vertical .v8-grade-table .v8-subject-cell{width:92px}
+.report-v9.vertical .v8-grade-table .v8-exam-cell{width:58px}
+.report-v9.vertical .v8-grade-table .v8-formative-cell{width:58px}
+.report-v9.vertical .v8-grade-table .v8-total-cell{width:55px}
+.report-v9.vertical .v8-grade-table thead th{font-size:11px}
+.report-v9.vertical .v8-grade-table .v8-sel-cell{font-size:9px}
+.report-v9.horizontal .v9-guide-columns{line-height:1.5}
+.report-v9.horizontal .v9-guide-columns h3{margin-top:13px;margin-bottom:7px}
+.report-v9.horizontal .v9-guide-columns li{margin:4px 0}
+.report-v9.horizontal .v9-policy-note{margin-top:10px;padding-top:8px}
+.report-v9.horizontal .v9-rubric tbody td,.report-v9.horizontal .v9-rubric tbody th{padding-top:6px;padding-bottom:6px}
+.report-v9.horizontal .v9-rubric-pair{grid-template-columns:0.7fr 1.3fr;gap:6px}
+.report-v9.horizontal .v9-rubric tbody .v9-rubric-pair>span{font-size:12px;line-height:1.4}
+.report-v9.horizontal .v9-rubric tbody .v9-rubric-pair>span+span{font-size:11.5px;line-height:1.35;padding-left:6px}
+.report-v9.horizontal .v9-guide-columns h3{margin-top:10px}
+.report-v9.horizontal .v9-policy-note{row-gap:2px}
+/* Keep common bilingual subject names to two lines without reducing text size. */
+.report-v9.horizontal .v8-grade-table .v8-subject-cell{width:148px}
+
+.report-v9 .book-period small{display:block;font:400 13px/1.5 "Noto Sans TC";margin-top:5px}.report-v9 .book-class{font-size:19px}.report-v9 .book-identity{width:310px;max-width:310px}.report-v9 .book-identity small{font-size:10px}

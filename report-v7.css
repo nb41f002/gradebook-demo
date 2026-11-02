@@ -1,0 +1,98 @@
+/* V7: readable report layouts; use the seven approved backgrounds unchanged. */
+.report-v7.book-sheet{font-size:16px;line-height:1.65}
+.report-v7.image-interior{padding:55px 72px 63px}
+.report-v7.image-interior.vertical{padding:62px 60px 68px}
+.report-v7 .book-header{height:108px;padding-bottom:16px;gap:22px}
+.report-v7 .title-zh{font-size:26px;line-height:1.35;letter-spacing:1px}
+.report-v7 .title-en{font-size:27px;line-height:1.15;letter-spacing:.2px}
+.report-v7 .book-identity{font-size:13px;line-height:1.7;max-width:235px}
+.report-v7 .book-kicker{font-size:11px;letter-spacing:1.5px}
+.report-v7.image-interior .book-flow{height:calc(100% - 124px);padding-top:19px;display:flow-root}
+.report-v7.image-interior.vertical .book-header{height:155px;gap:12px}
+.report-v7.image-interior.vertical .book-flow{height:calc(100% - 171px)}
+.report-v7.image-interior .book-footer{left:72px;right:72px;bottom:37px;font-size:11px}
+.report-v7.image-interior.vertical .book-footer{left:60px;right:60px;bottom:40px}
+.report-v7 .v7-flow-block{margin:0 0 18px}
+.report-v7 .v7-flow-block:last-child{margin-bottom:0}
+.report-v7 .v7-lead{font-size:18px;line-height:1.65;margin:0 0 16px}
+.report-v7 h3{font-size:19px;line-height:1.4;font-weight:600;margin:0 0 8px}
+.report-v7 h3 small{display:block;font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.2;font-weight:500;margin-top:5px}
+.report-v7 .v7-formulas{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.report-v7 .v7-formula{border-top:2px solid var(--book-color);padding:16px 0 0;margin:0}
+.report-v7 .v7-weights{display:flex;gap:20px;margin:15px 0}
+.report-v7 .v7-weights>div{flex:1;min-width:0}
+.report-v7 .v7-weights strong{font:600 40px/1 'Cormorant Garamond',serif;color:var(--book-color);display:block;margin-bottom:8px}
+.report-v7 .v7-weights strong small{display:inline;font:400 17px 'Noto Sans TC',sans-serif;margin-left:3px}
+.report-v7 .v7-weights span{font-size:16px;line-height:1.45;display:block}
+.report-v7 .v7-weights span small{font-size:13px;line-height:1.4;display:block;margin-top:3px;color:#51616c}
+.report-v7 .v7-equation{font-size:16px;line-height:1.65;padding-left:14px;border-left:2px solid color-mix(in srgb,var(--book-color) 28%,white)}
+.report-v7 .v7-formula-foot{font-size:14px;line-height:1.5;margin-top:11px}
+.report-v7 .v7-guide-note{border-top:1px solid #d8e0e5;padding-top:15px}
+.report-v7 .v7-guide-note h3{font-size:18px;margin-bottom:9px}
+.report-v7 .v7-guide-note ul{padding-left:23px;margin:0;font-size:16px;line-height:1.8}
+.report-v7 .v7-guide-note li{padding-left:3px;margin:2px 0}
+.report-v7.vertical .v7-formulas{gap:25px;grid-template-columns:1fr}
+.report-v7.vertical .v7-formula{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}
+.report-v7.vertical .v7-formula h3{grid-column:1/-1}
+.report-v7.vertical .v7-weights{gap:12px;margin:10px 0}
+.report-v7.vertical .v7-equation{align-self:center}
+.report-v7.vertical .v7-formula-foot{grid-column:1/-1}
+.report-v7 .v7-levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:0 0 16px;border-bottom:1px solid #d8e0e5}
+.report-v7 .v7-levels>div{display:flex;align-items:flex-start;gap:12px}
+.report-v7 .v7-levels strong{font:600 35px/1.1 'Cormorant Garamond',serif;color:var(--book-color)}
+.report-v7 .v7-levels b{display:block;font-size:14px;line-height:1.5;font-weight:500}
+.report-v7 .v7-levels small{display:block;font-size:14px;line-height:1.5;margin-top:4px}
+.report-v7 .v7-dimensions{display:grid;grid-template-columns:1fr 1fr;column-gap:34px;row-gap:17px}
+.report-v7 .v7-dimensions section{display:flex;gap:14px;min-width:0;margin:0}
+.report-v7 .v7-dimension-number{color:var(--book-color);font:500 25px/1.1 'Cormorant Garamond',serif;min-width:27px;padding-top:3px}
+.report-v7 .v7-dimensions h3{font-size:19px;margin:0 0 4px}
+.report-v7 .v7-dimensions small{display:block;font-size:14px;line-height:1.4;margin-bottom:5px;color:#51616c}
+.report-v7 .v7-dimensions p{font-size:16px;line-height:1.65;overflow-wrap:break-word}
+.report-v7 .v7-reading-note{border-top:1px solid #d8e0e5;padding-top:13px;font-size:16px;line-height:1.65}
+.report-v7.vertical .v7-levels{grid-template-columns:1fr 1fr;gap:18px}
+.report-v7.vertical .v7-dimensions{grid-template-columns:1fr;gap:22px}
+.report-v7 .v7-scheme{display:flex;justify-content:space-between;gap:20px;font-size:14px;line-height:1.5;color:var(--book-color);margin:0 0 12px}
+.report-v7.vertical .v7-scheme{flex-direction:column;gap:3px;margin-bottom:14px}
+.report-v7 .v7-subject{margin:0 0 15px;padding:0 0 14px;border-bottom:1px solid #cddce4;break-inside:avoid}
+.report-v7 .v7-subject-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:9px}
+.report-v7 .v7-subject-heading h3{font:600 20px/1.25 'Cormorant Garamond','Noto Serif TC',serif;margin:0;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.report-v7 .v7-subject-translation{font-family:'Noto Serif TC',serif;font-size:16px}
+.report-v7 .v7-subject-heading h3 small{flex-basis:100%;font:400 14px/1.5 'Noto Sans TC',sans-serif}
+.report-v7 .v7-overall{display:flex;align-items:center;gap:14px;flex-shrink:0}
+.report-v7 .v7-overall span{font-size:13px;line-height:1.2}
+.report-v7 .v7-overall small{font-size:11px;display:block;margin-top:3px}
+.report-v7 .v7-overall strong{font-size:26px;font-weight:600;line-height:1;color:var(--book-color);font-variant-numeric:tabular-nums}
+.report-v7 .v7-score-grid{display:grid;grid-template-columns:2fr 5fr;border-top:1px solid #d9e3e8;border-bottom:1px solid #d9e3e8;padding:8px 0;gap:14px}
+.report-v7 .v7-academic-scores{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-right:1px solid #d9e3e8;padding-right:14px}
+.report-v7 .formative .v7-academic-scores{grid-template-columns:1fr}
+.report-v7 .v7-academic-scores>div,.report-v7 .v7-sel-scores>div{display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;gap:5px;min-width:0}
+.report-v7 .v7-score-grid span{font-size:14px;line-height:1.35}
+.report-v7 .v7-score-grid small{font-size:11px;line-height:1.35;display:block;margin-top:2px}
+.report-v7 .v7-score-grid b{font-size:19px;font-weight:500;line-height:1.2;font-variant-numeric:tabular-nums}
+.report-v7 .v7-sel-scores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.report-v7 .v7-exam-split{display:flex;width:100%;justify-content:center;gap:8px}
+.report-v7 .v7-exam-split>span{flex:1;display:block}
+.report-v7 .v7-exam-split>span+span{border-left:1px solid #c6d6df;padding-left:8px}
+.report-v7 .v7-exam-split small{margin:0 0 3px}
+.report-v7 .v7-subject-comment{margin-top:8px}
+.report-v7 .v7-subject-comment>b{display:block;font-size:12px;line-height:1.5;font-weight:500;color:var(--book-color);margin-bottom:3px}
+.report-v7 .v7-subject-comment>b span{font-weight:400;margin-left:7px}
+.report-v7 .v7-subject-comment p{font-size:16px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.report-v7.vertical .v7-score-grid{grid-template-columns:1fr;gap:10px}
+.report-v7.vertical .v7-academic-scores{border-right:0;padding:0 0 9px;border-bottom:1px solid #d9e3e8}
+.report-v7.vertical .v7-academic-scores>div{display:flex;flex-direction:row;justify-content:space-between;padding:0 15px;gap:15px}
+.report-v7.vertical .v7-exam-split{max-width:100px}
+.report-v7.vertical .v7-subject{margin-bottom:17px;padding-bottom:17px}
+.report-v7 .book-cover-content{box-sizing:border-box;padding:24px 35px!important;gap:0}
+.report-v7 .book-cover-content h1{font-size:55px;line-height:1.06;margin:16px 0 12px}
+.report-v7 .book-cover-content h2{font-size:32px;margin:5px 0 12px}
+.report-v7 .book-cover-content p{margin:5px 0;font-size:16px}
+.report-v7 .book-cover-content .book-subtitle{font-size:20px}
+.report-v7 .cover-signatures{width:90%;gap:30px;margin-top:32px;font-size:14px;line-height:1.45}
+.report-v7 .cover-signatures span{min-width:0;flex:1;padding-top:8px}
+.report-v7 .cover-signatures small{display:block;font-size:12px;margin-top:3px}
+.report-v7.book-cover.vertical .book-cover-content{gap:7px;padding:25px 25px!important}
+.report-v7.book-cover.vertical .book-cover-content h1{font-size:60px}
+.report-v7.book-cover.motif-6 .book-cover-content{padding-left:115px!important}
+.report-v7.book-cover.vertical.motif-6 .book-cover-content{padding-left:78px!important}
+.report-v7.book-cover.vertical .cover-signatures{width:100%;gap:15px;margin-top:50px}

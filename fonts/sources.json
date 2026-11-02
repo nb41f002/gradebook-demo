@@ -1,0 +1,62 @@
+[
+  {
+    "family": "Cormorant Garamond",
+    "file": "cormorantgaramond-0.woff2",
+    "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_v86GnM.ttf"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "file": "cormorantgaramond-1.woff2",
+    "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_iE9GnM.ttf"
+  },
+  {
+    "family": "Cormorant Garamond",
+    "file": "cormorantgaramond-2.woff2",
+    "source": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_hg9GnM.ttf"
+  },
+  {
+    "family": "Noto Serif TC",
+    "file": "notoseriftc-0.woff2",
+    "source": "https://fonts.gstatic.com/s/notoseriftc/v36/XLYzIZb5bJNDGYxLBibeHZ0BnHwmuanx8cUaGX9aMOpD.ttf"
+  },
+  {
+    "family": "Noto Serif TC",
+    "file": "notoseriftc-1.woff2",
+    "source": "https://fonts.gstatic.com/s/notoseriftc/v36/XLYzIZb5bJNDGYxLBibeHZ0BnHwmuanx8cUaGX-EN-pD.ttf"
+  },
+  {
+    "family": "Noto Serif TC",
+    "file": "notoseriftc-2.woff2",
+    "source": "https://fonts.gstatic.com/s/notoseriftc/v36/XLYzIZb5bJNDGYxLBibeHZ0BnHwmuanx8cUaGX-9N-pD.ttf"
+  },
+  {
+    "family": "Noto Sans TC",
+    "file": "notosanstc-0.woff2",
+    "source": "https://fonts.gstatic.com/s/notosanstc/v39/-nFuOG829Oofr2wohFbTp9ifNAn722rq0MXz76Cy_Co.ttf"
+  },
+  {
+    "family": "Noto Sans TC",
+    "file": "notosanstc-1.woff2",
+    "source": "https://fonts.gstatic.com/s/notosanstc/v39/-nFuOG829Oofr2wohFbTp9ifNAn722rq0MXz7361_Co.ttf"
+  },
+  {
+    "family": "Noto Sans TC",
+    "file": "notosanstc-2.woff2",
+    "source": "https://fonts.gstatic.com/s/notosanstc/v39/-nFuOG829Oofr2wohFbTp9ifNAn722rq0MXz70e1_Co.ttf"
+  },
+  {
+    "family": "Libre Baskerville",
+    "file": "librebaskerville-0.woff2",
+    "source": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKUZrc3Hgbbcjq75U4uslyuy4kn0olVQ-LglH6T17uj8Q4SCQ.ttf"
+  },
+  {
+    "family": "Libre Baskerville",
+    "file": "librebaskerville-1.woff2",
+    "source": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKUZrc3Hgbbcjq75U4uslyuy4kn0olVQ-LglH6T17ujLwkSCQ.ttf"
+  },
+  {
+    "family": "Libre Baskerville",
+    "file": "librebaskerville-2.woff2",
+    "source": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKUZrc3Hgbbcjq75U4uslyuy4kn0olVQ-LglH6T17ujFgkSCQ.ttf"
+  }
+]

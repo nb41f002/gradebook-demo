@@ -8,6 +8,12 @@
   }
 
   const destination = new URL(target);
+  const views = new URLSearchParams(old.search).getAll('view');
+  const allowedViews = ['reports', 'classReview', 'history'];
+  destination.search = '';
+  if (views.length === 1 && allowedViews.includes(views[0])) {
+    destination.searchParams.set('view', views[0]);
+  }
   destination.hash = old.hash;
   old.replace(destination.href);
 })();

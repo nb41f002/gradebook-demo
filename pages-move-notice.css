@@ -1,0 +1,55 @@
+.pages-move-notice {
+  --notice-paper: #fffaf1;
+  --notice-ink: #2f251d;
+  --notice-action: #523a27;
+  position: fixed;
+  z-index: 2147483000;
+  right: max(0.75rem, env(safe-area-inset-right));
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+  box-sizing: border-box;
+  width: min(25rem, calc(100vw - 2rem));
+  padding: 1rem;
+  border: 1px solid var(--notice-action);
+  border-radius: 0.75rem;
+  background: var(--notice-paper);
+  color: var(--notice-ink);
+  box-shadow: 0 0.35rem 1.3rem #0004;
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.pages-move-notice[data-theme="bamboo"] {
+  --notice-paper: #1d140b;
+  --notice-ink: #f5e3b3;
+  --notice-action: #d4a94e;
+}
+.pages-move-notice[data-theme="research"] {
+  --notice-paper: #f4f7f1;
+  --notice-ink: #16422a;
+  --notice-action: #2c523e;
+}
+.pages-move-notice[data-theme="gradebook"],
+.pages-move-notice[data-theme="seminar"] {
+  --notice-paper: #f7faff;
+  --notice-ink: #142b43;
+  --notice-action: #244e74;
+}
+.pages-move-notice p { margin: 0.4rem 0; }
+.pages-move-notice a,
+.pages-move-notice button {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0.2rem 0.45rem 0.2rem 0;
+  padding: 0 0.65rem;
+  background: var(--notice-paper);
+  color: var(--notice-action);
+  border: 1px solid var(--notice-action);
+  border-radius: 0.35rem;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.pages-move-notice a:focus-visible,
+.pages-move-notice button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }

@@ -18,7 +18,7 @@
   const link = document.createElement('a');
   const updateTarget = () => {
     const current = new URL(window.location.href);
-    target.search = current.search;
+    target.search = '';
     target.hash = current.hash;
     link.href = target.href;
   };
